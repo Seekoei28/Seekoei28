@@ -15,12 +15,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Information Technology student
-- 💻 Interested in Software Development
-- 📱 Building applications using Flutter
-- 🌱 Currently learning C#, Dart and Software Engineering
-- 🤝 Interested in teamwork and collaborative projects
-- 🎯 Working towards becoming a professional Software Developer
+-  Information Technology Graduate
+-  Interested in Software/Web Development
+-  Building applications using Flutter, Dart, HTML, CSS, C#
+-  Currently learning C#, Dart and Software Engineering
+- Interested in teamwork and collaborative projects
+-  Working towards becoming a professional Software Developer
 
 ---
 
@@ -61,5 +61,5 @@ A student-focused communication and collaboration project.
 ---
 
 <p align="center">
-  <b>Building today. Innovating tomorrow. 🚀</b>
+  <b>Building today. Innovating tomorrow. </b>
 </p>
